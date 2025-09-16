@@ -1,0 +1,682 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour apprev="20986" appversion="7.1.8" start="node1" hassounds="0">
+  <panorama id="node1">
+    <input leveltilesize="510" leveltileurl="tiles/node1/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="-138.25" tilt="-7.61" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:38 p. m." author="" tags="Formato" copyright="" title="DCIM\Camera01\IMG_20250908_153757_00_101.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node1"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node2}" skinid="ht_node" pan="-136.09" description="" target="$fwd" tilt="5.3" id="Point01"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="318" popoutscaling="100" popbackmode="0" rotz="4.860" hidepinned="1" clickmode="4" rotx="-30.010" pan="32.130" roty="19.720" stretch="0.790" tilt="28.370" fov="8.380" id="Element01" height="159">
+        <source url="media/images8-1.png"/>
+      </image>
+      <image handcursor="0" width="318" popoutscaling="100" popbackmode="0" rotz="-12.330" hidepinned="1" clickmode="4" rotx="35.930" pan="-158.760" roty="20.790" stretch="1.991" tilt="5.240" fov="1.770" id="Element02" height="159">
+        <source url="media/551a4d23-8b82-48af-87eb-f4c92e9cce06-1.png"/>
+      </image>
+      <image handcursor="0" width="318" popoutscaling="100" popbackmode="0" rotz="4.830" hidepinned="1" clickmode="4" rotx="5.680" pan="-110.760" roty="-49.250" stretch="1.426" tilt="5.640" fov="2.710" id="Element03" height="159">
+        <source url="media/images-1.png"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="-4.090" hidepinned="1" clickmode="4" rotx="28.500" pan="-118.390" roty="10.240" stretch="1.999" tilt="0.850" fov="1.480" id="Element04" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+      <image handcursor="0" width="440" popoutscaling="100" popbackmode="0" rotz="-0.520" hidepinned="1" clickmode="4" rotx="1.530" pan="-140.140" roty="-60.490" stretch="0.511" tilt="2.640" fov="2.750" id="Element05" height="547">
+        <source url="media/rotulo-imprimir-prohibido-ingresar-casco-motocicleta_1030812-430-1.jpg"/>
+      </image>
+      <image handcursor="0" width="374" popoutscaling="100" popbackmode="0" rotz="1.859" hidepinned="1" clickmode="4" rotx="1.001" pan="-140.179" roty="-61.603" stretch="0.547" tilt="0.514" fov="2.372" id="Element06" height="573">
+        <source url="media/6138Re-QTUL._UF10001000_QL80_-1.jpg"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="1.466" hidepinned="1" clickmode="4" rotx="-1.739" pan="-133.269" roty="75.196" stretch="0.592" tilt="5.204" fov="4.340" id="Element07" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="-5.265" hidepinned="1" clickmode="4" rotx="6.612" pan="-148.691" roty="76.878" stretch="0.535" tilt="4.512" fov="4.677" id="Element08" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node2">
+    <input leveltilesize="510" leveltileurl="tiles/node2/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="-105.01" tilt="-10.26" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:37 p. m." author="" tags="Formato" copyright="" title="DCIM\Camera01\IMG_20250908_153703_00_100.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node2"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node3}" skinid="ht_node" pan="-104.64" description="" target="" tilt="-0.35" id="Point01"/>
+      <hotspot title="" url="{node1}" skinid="ht_node" pan="-275.22" description="" target="" tilt="-20.37" id="Point02"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="318" popoutscaling="100" popbackmode="0" rotz="0.240" hidepinned="1" clickmode="4" rotx="-2.210" pan="-21.550" roty="46.730" stretch="0.734" tilt="9.170" fov="16.750" id="Element02" height="159">
+        <source url="media/images-1.png"/>
+      </image>
+      <image handcursor="0" width="100" popoutscaling="100" popbackmode="0" rotz="2.730" hidepinned="0" clickmode="0" rotx="53.809" pan="-17.879" roty="-3.701" stretch="1.824" tilt="9.639" fov="2.648" id="Element03" height="100">
+        <source url="media/1176-1.png"/>
+      </image>
+      <image handcursor="0" width="319" popoutscaling="100" popbackmode="0" rotz="-3.610" hidepinned="1" clickmode="4" rotx="1.410" pan="179.040" roty="49.570" stretch="0.510" tilt="9.010" fov="12.590" id="Element01" height="159">
+        <source url="media/551a4d23-8b82-48af-87eb-f4c92e9cce06-1.png"/>
+      </image>
+      <image handcursor="0" width="600" popoutscaling="100" popbackmode="0" rotz="4.820" hidepinned="1" clickmode="4" rotx="47.670" pan="-57.470" roty="-3.650" stretch="1.579" tilt="0.670" fov="4.660" id="Element04" height="425">
+        <source url="media/libre-de-humo-1.png"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="-6.440" hidepinned="1" clickmode="4" rotx="-10.710" pan="-123.520" roty="-47.870" stretch="1.207" tilt="5.410" fov="3.050" id="Element05" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+      <image handcursor="0" width="374" popoutscaling="100" popbackmode="0" rotz="4.790" hidepinned="1" clickmode="4" rotx="6.520" pan="-110.600" roty="-69.570" stretch="0.529" tilt="-1.670" fov="4.410" id="Element06" height="573">
+        <source url="media/6138Re-QTUL._UF10001000_QL80_-1.jpg"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="-7.610" hidepinned="1" clickmode="4" rotx="4.440" pan="-100.310" roty="75.220" stretch="0.570" tilt="7.690" fov="9.130" id="Element07" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+      <image handcursor="0" width="440" popoutscaling="100" popbackmode="0" rotz="-0.520" hidepinned="1" clickmode="4" rotx="1.530" pan="-110.540" roty="-60.490" stretch="0.511" tilt="1.680" fov="2.750" id="Element08" height="547">
+        <source url="media/rotulo-imprimir-prohibido-ingresar-casco-motocicleta_1030812-430-1.jpg"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="-3.199" hidepinned="1" clickmode="4" rotx="0.831" pan="-65.581" roty="76.096" stretch="0.652" tilt="-3.037" fov="9.963" id="Element09" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node3">
+    <input leveltilesize="510" leveltileurl="tiles/node3/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="-149.36" tilt="-10.27" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:38 p. m." author="" tags="Formato" copyright="" title="DCIM\Camera01\IMG_20250908_153841_00_102.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node3"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node4}" skinid="ht_node" pan="-157.51" description="" target="" tilt="-3.43" id="Point01"/>
+      <hotspot title="" url="{node2}" skinid="ht_node" pan="-36.51" description="" target="" tilt="-17.17" id="Point02"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="500" popoutscaling="100" popbackmode="0" rotz="10.748" hidepinned="1" clickmode="4" rotx="32.475" pan="3.657" roty="-20.474" stretch="1.210" tilt="9.759" fov="12.229" id="Element01" height="500">
+        <source url="media/senal-extintor-gas-carbonico-20x25-1.jpg"/>
+      </image>
+      <image handcursor="0" width="434" popoutscaling="100" popbackmode="0" rotz="-13.690" hidepinned="1" clickmode="4" rotx="41.540" pan="72.890" roty="15.200" stretch="1.744" tilt="13.480" fov="4.730" id="Element03" height="641">
+        <source url="media/464f03ee-1443-4fda-8498-4276dec91ed4.9e6d8a32a227b682c9fe8ef7ba451a26-1.jpeg"/>
+      </image>
+      <image handcursor="0" width="536" popoutscaling="100" popbackmode="0" rotz="-1.540" hidepinned="1" clickmode="4" rotx="-53.080" pan="-146.270" roty="-0.570" stretch="0.611" tilt="-11.220" fov="5.170" id="Element04" height="649">
+        <source url="media/b4eeb8af793c2eb897646664ed6f2038-1.jpg"/>
+      </image>
+      <image handcursor="0" width="804" popoutscaling="100" popbackmode="0" rotz="-0.538" hidepinned="1" clickmode="4" rotx="-0.534" pan="-129.166" roty="-67.553" stretch="1.037" tilt="-3.128" fov="7.081" id="Element05" height="390">
+        <source url="media/AP12_189_PELIGRORIESGOELECTRICO_SENALIZACHILE_1024x1024-1.png"/>
+      </image>
+      <image handcursor="0" width="393" popoutscaling="100" popbackmode="0" rotz="5.920" hidepinned="1" clickmode="4" rotx="52.250" pan="17.780" roty="-2.110" stretch="1.405" tilt="11.540" fov="9.360" id="Element06" height="583">
+        <source url="media/multiproposito-1-1.jpg"/>
+      </image>
+      <image handcursor="0" width="440" popoutscaling="100" popbackmode="0" rotz="4.556" hidepinned="1" clickmode="4" rotx="22.660" pan="-82.671" roty="-25.399" stretch="0.759" tilt="2.853" fov="3.883" id="Element07" height="547">
+        <source url="media/rotulo-imprimir-prohibido-ingresar-casco-motocicleta_1030812-430-1.jpg"/>
+      </image>
+      <image handcursor="0" width="374" popoutscaling="100" popbackmode="0" rotz="4.755" hidepinned="1" clickmode="4" rotx="-2.005" pan="-82.592" roty="38.146" stretch="0.830" tilt="-2.566" fov="4.311" id="Element08" height="573">
+        <source url="media/6138Re-QTUL._UF10001000_QL80_-1.jpg"/>
+      </image>
+      <image handcursor="0" width="636" popoutscaling="100" popbackmode="0" rotz="-9.620" hidepinned="1" clickmode="4" rotx="46.220" pan="59.570" roty="10.330" stretch="0.506" tilt="20.520" fov="10.740" id="Element02" height="524">
+        <source url="media/551a4d23-8b82-48af-87eb-f4c92e9cce06-1.png"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node4">
+    <input leveltilesize="510" leveltileurl="tiles/node4/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="74.87" tilt="-16.45" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:39 p. m." author="" tags="Formato" copyright="" title="DCIM\Camera01\IMG_20250908_153906_00_103.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node4"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node5}" skinid="ht_node" pan="-300.44" description="" target="" tilt="9.42" id="Point01"/>
+      <hotspot title="" url="{node3}" skinid="ht_node" pan="-242.73" description="" target="" tilt="-34.36" id="Point02"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="318" popoutscaling="100" popbackmode="0" rotz="6.560" hidepinned="1" clickmode="4" rotx="24.666" pan="-129.852" roty="-25.501" stretch="0.924" tilt="32.456" fov="21.534" id="Element01" height="159">
+        <source url="media/imagess-1.png"/>
+      </image>
+      <image handcursor="0" width="393" popoutscaling="100" popbackmode="0" rotz="-21.150" hidepinned="1" clickmode="4" rotx="51.500" pan="-63.680" roty="15.430" stretch="1.690" tilt="18.750" fov="7.440" id="Element02" height="583">
+        <source url="media/multiproposito-1-1.jpg"/>
+      </image>
+      <image handcursor="0" width="650" popoutscaling="100" popbackmode="0" rotz="0.130" hidepinned="1" clickmode="4" rotx="44.730" pan="148.610" roty="0.260" stretch="1.009" tilt="0.810" fov="12.380" id="Element03" height="398">
+        <source url="media/46378_16-1.jpg"/>
+      </image>
+      <image handcursor="0" width="1536" popoutscaling="100" popbackmode="0" rotz="-0.460" hidepinned="1" clickmode="4" rotx="17.720" pan="-129.810" roty="-30.880" stretch="0.512" tilt="19.090" fov="22.470" id="Element04" height="1024">
+        <source url="media/451a11e9-622f-4302-885b-d36995f9385d-1.png"/>
+      </image>
+      <image handcursor="0" width="650" popoutscaling="100" popbackmode="0" rotz="-41.070" hidepinned="1" clickmode="4" rotx="49.860" pan="47.670" roty="45.220" stretch="1.844" tilt="22.710" fov="2.450" id="Element05" height="398">
+        <source url="media/46378_16-1.jpg"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node11">
+    <input leveltilesize="510" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="84.75" tilt="-32.08" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:43 p. m." author="" tags="Desktop" copyright="" title="DCIM\Camera01\IMG_20250908_154258_00_110.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node11"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node5}" skinid="ht_node" pan="-235.83" description="" target="" tilt="-47.01" id="Point01"/>
+      <hotspot title="" url="{node12}" skinid="ht_node" pan="-283.77" description="" target="" tilt="1.71" id="Point02"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="318" popoutscaling="100" popbackmode="0" rotz="4.700" hidepinned="1" clickmode="4" rotx="33.350" pan="-105.720" roty="-15.250" stretch="1.123" tilt="23.840" fov="21.070" id="Element01" height="159">
+        <source url="media/imagess-1.png"/>
+      </image>
+      <image handcursor="0" width="636" popoutscaling="100" popbackmode="0" rotz="1.040" hidepinned="1" clickmode="4" rotx="-27.200" pan="-104.030" roty="1.630" stretch="0.952" tilt="9.870" fov="17.570" id="Element02" height="324">
+        <source url="media/451a11e9-622f-4302-885b-d36995f9385d-1.png"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node5">
+    <input leveltilesize="510" leveltileurl="tiles/node5/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="-83.1" tilt="-15.13" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:39 p. m." author="" tags="Formato" copyright="" title="DCIM\Camera01\IMG_20250908_153933_00_104.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node5"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node4}" skinid="ht_node" pan="-216.39" description="" target="" tilt="-38.62" id="Point01"/>
+      <hotspot title="" url="{node6}" skinid="ht_node" pan="-129.05" description="" target="" tilt="-17.01" id="Point02"/>
+      <hotspot title="" url="{node11}" skinid="ht_node" pan="-262.43" description="" target="" tilt="6.15" id="Point03"/>
+      <hotspot title="" url="{node7}" skinid="ht_node" pan="-44.72" description="" target="" tilt="-28.29" id="Point04"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="804" popoutscaling="100" popbackmode="0" rotz="-4.730" hidepinned="1" clickmode="4" rotx="1.030" pan="31.220" roty="5.270" stretch="1.114" tilt="20.770" fov="13.200" id="Element01" height="390">
+        <source url="media/AP12_189_PELIGRORIESGOELECTRICO_SENALIZACHILE_1024x1024-1.png"/>
+      </image>
+      <image handcursor="0" width="500" popoutscaling="100" popbackmode="0" rotz="-14.755" hidepinned="1" clickmode="4" rotx="34.157" pan="-176.698" roty="26.305" stretch="1.960" tilt="5.207" fov="3.236" id="Element02" height="500">
+        <source url="media/senal-extintor-gas-carbonico-20x25-1.jpg"/>
+      </image>
+      <image handcursor="0" width="222" popoutscaling="100" popbackmode="0" rotz="-0.810" hidepinned="1" clickmode="4" rotx="-4.110" pan="-41.340" roty="-39.200" stretch="1.027" tilt="2.870" fov="4.800" id="Element03" height="111">
+        <source url="media/Camilla-1.png"/>
+      </image>
+      <image handcursor="0" width="650" popoutscaling="100" popbackmode="0" rotz="-6.380" hidepinned="1" clickmode="4" rotx="-12.810" pan="158.310" roty="-21.440" stretch="1.063" tilt="-4.620" fov="8.720" id="Element04" height="398">
+        <source url="media/46378_16-1.jpg"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="-2.770" hidepinned="1" clickmode="4" rotx="-7.660" pan="-68.540" roty="-26.060" stretch="1.998" tilt="8.900" fov="2.290" id="Element05" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="-2.770" hidepinned="1" clickmode="4" rotx="-7.660" pan="-52.370" roty="-26.060" stretch="1.998" tilt="8.990" fov="2.290" id="Element06" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+      <image handcursor="0" width="250" popoutscaling="100" popbackmode="0" rotz="4.940" hidepinned="1" clickmode="4" rotx="16.600" pan="-131.570" roty="-4.370" stretch="0.847" tilt="2.320" fov="1.450" id="Element07" height="343">
+        <source url="media/file-1.png"/>
+      </image>
+      <image handcursor="0" width="393" popoutscaling="100" popbackmode="0" rotz="-16.430" hidepinned="1" clickmode="4" rotx="-17.050" pan="-178.960" roty="-50.950" stretch="1.567" tilt="5.670" fov="2.370" id="Element08" height="583">
+        <source url="media/multiproposito-1-1.jpg"/>
+      </image>
+      <image handcursor="0" width="1536" popoutscaling="100" popbackmode="0" rotz="-45.550" hidepinned="1" clickmode="4" rotx="61.300" pan="89.990" roty="42.890" stretch="1.748" tilt="21.020" fov="2.910" id="Element09" height="1024">
+        <source url="media/551a4d23-8b82-48af-87eb-f4c92e9cce06-1.png"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node12">
+    <input leveltilesize="510" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="-134.63" tilt="-14.24" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:43 p. m." author="" tags="Desktop" copyright="" title="DCIM\Camera01\IMG_20250908_154324_00_111.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node12"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node11}" skinid="ht_node" pan="-211.38" description="" target="" tilt="-38.33" id="Point01"/>
+      <hotspot title="" url="{node13}" skinid="ht_node" pan="-128.02" description="" target="" tilt="-7.52" id="Point02"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="804" popoutscaling="100" popbackmode="0" rotz="-4.998" hidepinned="0" clickmode="4" rotx="12.621" pan="55.366" roty="19.253" stretch="1.084" tilt="19.456" fov="12.508" id="Element01" height="390">
+        <source url="media/AP12_189_PELIGRORIESGOELECTRICO_SENALIZACHILE_1024x1024-1.png"/>
+      </image>
+      <image handcursor="0" width="1080" popoutscaling="100" popbackmode="0" rotz="-2.230" hidepinned="1" clickmode="4" rotx="42.930" pan="-100.730" roty="-1.580" stretch="1.038" tilt="-0.300" fov="2.190" id="Element02" height="1080">
+        <source url="media/libre-de-humo-1.png"/>
+      </image>
+      <image handcursor="0" width="650" popoutscaling="100" popbackmode="0" rotz="-18.670" hidepinned="1" clickmode="4" rotx="30.070" pan="-174.700" roty="30.880" stretch="1.479" tilt="11.430" fov="5.810" id="Element03" height="398">
+        <source url="media/46378_16-1.jpg"/>
+      </image>
+      <image handcursor="0" width="1576" popoutscaling="100" popbackmode="0" rotz="12.650" hidepinned="1" clickmode="4" rotx="15.080" pan="-174.850" roty="-67.420" stretch="2.000" tilt="1.650" fov="8.990" id="Element04" height="742">
+        <source url="media/PROHIBIDO-USAR-ASCENSOR-EN-CASO-EMERGENCIA-116-1.png"/>
+      </image>
+      <image handcursor="0" width="574" popoutscaling="100" popbackmode="0" rotz="2.950" hidepinned="1" clickmode="4" rotx="38.090" pan="-159.040" roty="-6.390" stretch="2.000" tilt="0.280" fov="2.060" id="Element05" height="873">
+        <source url="media/6138Re-QTUL._UF10001000_QL80_-1.jpg"/>
+      </image>
+      <image handcursor="0" width="222" popoutscaling="100" popbackmode="0" rotz="-20.650" hidepinned="1" clickmode="4" rotx="-14.530" pan="-153.300" roty="-65.600" stretch="1.999" tilt="3.970" fov="2.510" id="Element06" height="111">
+        <source url="media/Camilla-1.png"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="7.660" hidepinned="1" clickmode="4" rotx="8.410" pan="-89.930" roty="-42.940" stretch="1.976" tilt="7.600" fov="1.930" id="Element07" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+      <image handcursor="0" width="650" popoutscaling="100" popbackmode="0" rotz="-26.140" hidepinned="1" clickmode="4" rotx="-28.720" pan="110.680" roty="-43.220" stretch="1.699" tilt="19.320" fov="2.040" id="Element08" height="398">
+        <source url="media/46378_16-1.jpg"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node13">
+    <input leveltilesize="510" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="-120.34" tilt="-18.13" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:44 p. m." author="" tags="Desktop" copyright="" title="DCIM\Camera01\IMG_20250908_154352_00_112.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node13"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node12}" skinid="ht_node" pan="-205.35" description="" target="" tilt="-28.78" id="Point01"/>
+      <hotspot title="" url="{node14}" skinid="ht_node" pan="-128.55" description="" target="" tilt="-10.02" id="Point02"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="650" popoutscaling="100" popbackmode="0" rotz="-18.670" hidepinned="1" clickmode="4" rotx="30.070" pan="-185.680" roty="30.880" stretch="1.479" tilt="4.260" fov="5.810" id="Element01" height="398">
+        <source url="media/46378_16-1.jpg"/>
+      </image>
+      <image handcursor="0" width="1576" popoutscaling="100" popbackmode="0" rotz="12.650" hidepinned="1" clickmode="4" rotx="15.080" pan="-185.640" roty="-67.420" stretch="2.000" tilt="-1.490" fov="8.990" id="Element02" height="742">
+        <source url="media/PROHIBIDO-USAR-ASCENSOR-EN-CASO-EMERGENCIA-116-1.png"/>
+      </image>
+      <image handcursor="0" width="222" popoutscaling="100" popbackmode="0" rotz="-6.200" hidepinned="1" clickmode="4" rotx="-5.110" pan="-154.090" roty="-49.390" stretch="1.099" tilt="1.980" fov="2.510" id="Element03" height="111">
+        <source url="media/Camilla-1.png"/>
+      </image>
+      <image handcursor="0" width="800" popoutscaling="100" popbackmode="0" rotz="16.258" hidepinned="1" clickmode="4" rotx="39.977" pan="101.267" roty="-32.366" stretch="1.942" tilt="11.210" fov="4.986" id="Element04" height="800">
+        <source url="media/senal-extintor-gas-carbonico-20x25-1.jpg"/>
+      </image>
+      <image handcursor="0" width="318" popoutscaling="100" popbackmode="0" rotz="16.030" hidepinned="1" clickmode="4" rotx="25.630" pan="82.700" roty="-46.630" stretch="1.870" tilt="7.940" fov="2.690" id="Element05" height="159">
+        <source url="media/images-1.png"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="-16.930" hidepinned="1" clickmode="4" rotx="-13.990" pan="-101.020" roty="-66.610" stretch="1.982" tilt="15.270" fov="4.330" id="Element06" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+      <image handcursor="0" width="312" popoutscaling="100" popbackmode="0" rotz="47.930" hidepinned="1" clickmode="4" rotx="-59.620" pan="117.200" roty="62.940" stretch="1.845" tilt="-26.400" fov="13.830" id="Element07" height="162">
+        <source url="media/images7-1.png"/>
+      </image>
+      <image handcursor="0" width="804" popoutscaling="100" popbackmode="0" rotz="-19.466" hidepinned="0" clickmode="0" rotx="24.500" pan="127.802" roty="50.519" stretch="1.790" tilt="8.363" fov="3.015" id="Element08" height="390">
+        <source url="media/AP12_189_PELIGRORIESGOELECTRICO_SENALIZACHILE_1024x1024.png"/>
+      </image>
+      <image handcursor="0" width="393" popoutscaling="100" popbackmode="0" rotz="14.580" hidepinned="1" clickmode="4" rotx="39.640" pan="92.100" roty="-13.510" stretch="1.756" tilt="9.300" fov="2.960" id="Element09" height="583">
+        <source url="media/multiproposito-1-1.jpg"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node14">
+    <input leveltilesize="510" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="-16.79" tilt="-21.46" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:44 p. m." author="" tags="Desktop" copyright="" title="DCIM\Camera01\IMG_20250908_154411_00_113.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node14"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node13}" skinid="ht_node" pan="-171.77" description="" target="" tilt="-21.39" id="Point01"/>
+      <hotspot title="" url="{node16}" skinid="ht_node" pan="-13.85" description="" target="" tilt="-11.76" id="Point02"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="260" popoutscaling="100" popbackmode="0" rotz="-25.745" hidepinned="0" clickmode="0" rotx="68.012" pan="-46.638" roty="16.661" stretch="1.884" tilt="16.186" fov="8.082" id="Element01" height="194">
+        <source url="media/imagesss.jpg"/>
+      </image>
+      <image handcursor="0" width="1080" popoutscaling="100" popbackmode="0" rotz="-2.910" hidepinned="1" clickmode="4" rotx="13.420" pan="108.000" roty="10.730" stretch="0.644" tilt="8.710" fov="8.880" id="Element02" height="1080">
+        <source url="media/libre-de-humo-1.png"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="9.143" hidepinned="1" clickmode="4" rotx="9.910" pan="45.390" roty="-34.985" stretch="1.892" tilt="17.488" fov="4.748" id="Element03" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+      <image handcursor="0" width="222" popoutscaling="100" popbackmode="0" rotz="-3.480" hidepinned="1" clickmode="4" rotx="-56.680" pan="-94.940" roty="-3.190" stretch="1.966" tilt="4.650" fov="5.290" id="Element04" height="111">
+        <source url="media/Camilla-1.png"/>
+      </image>
+      <image handcursor="0" width="574" popoutscaling="100" popbackmode="0" rotz="-2.830" hidepinned="1" clickmode="4" rotx="57.840" pan="-128.830" roty="-0.680" stretch="1.996" tilt="-0.670" fov="3.150" id="Element05" height="873">
+        <source url="media/6138Re-QTUL._UF10001000_QL80_-1.jpg"/>
+      </image>
+      <image handcursor="0" width="804" popoutscaling="100" popbackmode="0" rotz="-1.570" hidepinned="1" clickmode="4" rotx="3.960" pan="-169.510" roty="-50.980" stretch="0.739" tilt="5.210" fov="3.960" id="Element06" height="390">
+        <source url="media/AP12_189_PELIGRORIESGOELECTRICO_SENALIZACHILE_1024x1024-1.png"/>
+      </image>
+      <image handcursor="0" width="1351" popoutscaling="100" popbackmode="0" rotz="10.630" hidepinned="1" clickmode="4" rotx="31.050" pan="179.820" roty="-17.330" stretch="1.855" tilt="-9.240" fov="2.630" id="Element07" height="1890">
+        <source url="media/142452-1.jpg"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="-20.130" hidepinned="1" clickmode="4" rotx="24.100" pan="133.330" roty="59.370" stretch="1.929" tilt="20.280" fov="3.270" id="Element08" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node16">
+    <input leveltilesize="510" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="-7.81" tilt="-16.68" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:44 p. m." author="" tags="Desktop" copyright="" title="DCIM\Camera01\IMG_20250908_154432_00_114.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node16"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node12}" skinid="ht_node" pan="-176.78" description="" target="" tilt="-11.28" id="Point01"/>
+      <hotspot title="" url="{node15}" skinid="ht_node" pan="-2.51999" description="" target="" tilt="-6.51" id="Point02"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="216" popoutscaling="100" popbackmode="0" rotz="6.470" hidepinned="0" clickmode="4" rotx="40.590" pan="72.820" roty="-4.680" stretch="1.623" tilt="12.680" fov="12.180" id="Element01" height="101">
+        <source url="media/imagessss-1.png"/>
+      </image>
+      <image handcursor="0" width="1536" popoutscaling="100" popbackmode="0" rotz="25.447" hidepinned="0" clickmode="0" rotx="31.049" pan="-168.233" roty="-67.249" stretch="1.083" tilt="9.438" fov="3.423" id="Element02" height="1024">
+        <source url="media/551a4d23-8b82-48af-87eb-f4c92e9cce06.png"/>
+      </image>
+      <image handcursor="0" width="312" popoutscaling="100" popbackmode="0" rotz="10.440" hidepinned="1" clickmode="4" rotx="-7.740" pan="20.910" roty="66.270" stretch="0.972" tilt="4.330" fov="6.160" id="Element03" height="162">
+        <source url="media/images7-1.png"/>
+      </image>
+      <image handcursor="0" width="1351" popoutscaling="100" popbackmode="0" rotz="-9.217" hidepinned="1" clickmode="4" rotx="-8.775" pan="-175.947" roty="-34.612" stretch="1.367" tilt="-4.270" fov="1.780" id="Element04" height="1890">
+        <source url="media/142452-1.jpg"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node15">
+    <input leveltilesize="510" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="7.19" tilt="-10.28" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:45 p. m." author="" tags="Desktop" copyright="" title="DCIM\Camera01\IMG_20250908_154503_00_115.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node15"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node16}" skinid="ht_node" pan="-164.54" description="" target="" tilt="-16.96" id="Point01"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node6">
+    <input leveltilesize="510" leveltileurl="tiles/node6/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="-32.63" tilt="-12.74" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:40 p. m." author="" tags="Formato" copyright="" title="DCIM\Camera01\IMG_20250908_153954_00_105.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node6"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node7}" skinid="ht_node" pan="-233.56" description="" target="" tilt="-8.34" id="Point01"/>
+      <hotspot title="" url="{node5}" skinid="ht_node" pan="-187.51" description="" target="" tilt="-21.54" id="Point02"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="500" popoutscaling="100" popbackmode="0" rotz="5.150" hidepinned="1" clickmode="4" rotx="13.790" pan="-151.540" roty="-35.570" stretch="0.869" tilt="8.820" fov="5.670" id="Element02" height="500">
+        <source url="media/senal-extintor-gas-carbonico-20x25-1.jpg"/>
+      </image>
+      <image handcursor="0" width="393" popoutscaling="100" popbackmode="0" rotz="-3.950" hidepinned="1" clickmode="4" rotx="45.720" pan="-145.810" roty="1.180" stretch="1.023" tilt="8.920" fov="4.710" id="Element03" height="583">
+        <source url="media/multiproposito-1-1.jpg"/>
+      </image>
+      <image handcursor="0" width="250" popoutscaling="100" popbackmode="0" rotz="8.160" hidepinned="1" clickmode="4" rotx="-56.970" pan="-15.580" roty="5.670" stretch="1.439" tilt="4.290" fov="2.750" id="Element01" height="343">
+        <source url="media/file-1.png"/>
+      </image>
+      <image handcursor="0" width="318" popoutscaling="100" popbackmode="0" rotz="-3.620" hidepinned="1" clickmode="4" rotx="44.930" pan="-28.190" roty="-0.220" stretch="1.234" tilt="8.150" fov="3.830" id="Element04" height="159">
+        <source url="media/images-1.png"/>
+      </image>
+      <image handcursor="0" width="804" popoutscaling="100" popbackmode="0" rotz="-2.090" hidepinned="1" clickmode="4" rotx="-4.780" pan="154.190" roty="-35.540" stretch="1.111" tilt="7.710" fov="3.910" id="Element05" height="390">
+        <source url="media/AP12_189_PELIGRORIESGOELECTRICO_SENALIZACHILE_1024x1024-1.png"/>
+      </image>
+      <image handcursor="0" width="222" popoutscaling="100" popbackmode="0" rotz="-0.660" hidepinned="1" clickmode="4" rotx="5.790" pan="110.810" roty="-34.920" stretch="1.856" tilt="4.450" fov="1.580" id="Element06" height="111">
+        <source url="media/Camilla-1.png"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="6.611" hidepinned="1" clickmode="4" rotx="-12.376" pan="100.584" roty="64.119" stretch="1.651" tilt="11.595" fov="4.768" id="Element07" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="-2.271" hidepinned="1" clickmode="4" rotx="-0.625" pan="107.418" roty="53.664" stretch="1.783" tilt="10.031" fov="3.256" id="Element08" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node7">
+    <input leveltilesize="510" leveltileurl="tiles/node7/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="88.05" tilt="-19.42" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:40 p. m." author="" tags="Formato" copyright="" title="DCIM\Camera01\IMG_20250908_154039_00_106.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node7"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node6}" skinid="ht_node" pan="-95.91" description="" target="" tilt="-31.51" id="Point01"/>
+      <hotspot title="" url="{node8}" skinid="ht_node" pan="-264.87" description="" target="" tilt="-11.78" id="Point02"/>
+      <hotspot title="" url="{node10}" skinid="ht_node" pan="-195.58" description="" target="" tilt="-6.35" id="Point03"/>
+    </hotspots>
+    <media>
+      <image handcursor="0" width="513" popoutscaling="100" popbackmode="0" rotz="-22.760" hidepinned="1" clickmode="4" rotx="62.530" pan="-123.990" roty="8.050" stretch="1.953" tilt="10.130" fov="4.720" id="Element01" height="237">
+        <source url="media/images-1.png"/>
+      </image>
+      <image handcursor="0" width="222" popoutscaling="100" popbackmode="0" rotz="1.000" hidepinned="0" clickmode="4" rotx="7.000" pan="-0.390" roty="0.000" stretch="1.000" tilt="7.850" fov="30.000" id="Element02" height="111">
+        <source url="media/Camilla-1.png"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="21.912" hidepinned="1" clickmode="4" rotx="-21.012" pan="-60.724" roty="55.559" stretch="1.999" tilt="16.918" fov="6.436" id="Element03" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+      <image handcursor="0" width="237" popoutscaling="100" popbackmode="0" rotz="21.912" hidepinned="1" clickmode="4" rotx="-21.012" pan="-71.070" roty="55.559" stretch="1.999" tilt="10.450" fov="6.436" id="Element04" height="163">
+        <source url="media/images3-1.jpg"/>
+      </image>
+    </media>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node8">
+    <input leveltilesize="510" leveltileurl="tiles/node8/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="70.45" tilt="-10.87" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:41 p. m." author="" tags="Formato" copyright="" title="DCIM\Camera01\IMG_20250908_154059_00_107.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node8"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node7}" skinid="ht_node" pan="-104.46" description="" target="" tilt="-28.88" id="Point01"/>
+      <hotspot title="" url="{node9}" skinid="ht_node" pan="-283.02" description="" target="" tilt="-4.96" id="Point02"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node9">
+    <input leveltilesize="510" leveltileurl="tiles/node9/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="78.61" tilt="-6.65" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:41 p. m." author="" tags="Formato" copyright="" title="DCIM\Camera01\IMG_20250908_154116_00_108.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node9"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node8}" skinid="ht_node" pan="-103.65" description="" target="" tilt="-16.41" id="Point01"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <panorama id="node10">
+    <input leveltilesize="510" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" width="2976" levelingroll="0" levelingpitch="0" levelbias="0.400" overlap="1" height="2976" levelbiashidpi="1.000">
+      <level width="2976" predecode="0" height="2976" preload="0"/>
+      <level width="1488" predecode="0" height="1488" preload="0"/>
+      <level width="744" predecode="0" height="744" preload="0"/>
+      <level width="372" predecode="1" height="372" preload="1"/>
+      <preview strip="1" color="0x808080"/>
+    </input>
+    <view fovmode="2" pannorth="0">
+      <start pan="17.2" tilt="-0.94" fov="108.94" projection="4"/>
+      <flyin pan="0" tilt="-90" fov="170" projection="9"/>
+      <min pan="0" tilt="-90" fovpixel="2"/>
+      <max fovstereographic="330" pan="360" tilt="90" fov="140" fovfisheye="360" scaletofit="1"/>
+    </view>
+    <userdata customnodeid="" description="" datetime="08/09/2025 03:41 p. m." author="" tags="Formato" copyright="" title="DCIM\Camera01\IMG_20250908_154137_00_109.ins" source="" info="" longitude="" heading="0" comment="" latitude="" nodeid="node10"/>
+    <hotspots smoothmovement="0" width="180" wordwrap="1" height="20">
+      <label borderalpha="1" border="1" width="180" backgroundalpha="1" enabled="1" textcolor="0x000000" backgroundcolor="0xffffff" borderradius="1" wordwrap="1" bordercolor="0x000000" background="1" textalpha="1" height="20"/>
+      <polystyle borderalpha="1" bordercolor="0x0000ff" backgroundalpha="0.25098" mode="0" backgroundcolor="0x0000ff" handcursor="1"/>
+      <hotspot title="" url="{node7}" skinid="ht_node" pan="-161.52" description="" target="" tilt="-5.78" id="Point01"/>
+    </hotspots>
+    <media/>
+    <transition blendtime="1" zoomfov="40" zoomafterinfov="140" enabled="1" softedge="0" zoomin="0" zoomspeed="2" zoomoutpause="1" zoomout="0" zoomafteroutfov="40" delay="none" type="crossdissolve" blendcolor="0x000000"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" animsequence="Animation01" clipsrandom="0"/>
+    <control lockedkeyboard="0" sensitivity="8" rubberband="0" zoomcentercursor="1" contextvr="1" lockedwheel="0" hideabout="0" lockedmouse="0" contextprojections="0" invertcontrol="1" lockedkeyboardzoom="0" simulatemass="1" contextfullscreen="1" speedwheel="1" invertwheel="0" dblclickfullscreen="0"/>
+  </panorama>
+  <masternode>
+    <userdata title="Alcaldia Piloto" description="" comment="" author="" tags="" copyright=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
